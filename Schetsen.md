@@ -6,4 +6,5 @@ Bij deze schets heb ik een grid gebruikt met een grotere ruimte in mijn rows voo
 ## Basic layout 2
 
 ![WhatsApp Image 2023-10-02 at 11 15 22](https://github.com/Daan645/layout-in-css/assets/54812898/b9918199-ea24-46f3-8995-472adfc6e366)
+Ik heb bij deze opdracht flexbox gebruikt met een direction column zodat deze op de y-as gaat. Met flex grow heb ik de groottes van de kolommen aangepast.  
 
