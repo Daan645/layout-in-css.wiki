@@ -8,3 +8,8 @@ Bij deze schets heb ik een grid gebruikt met een grotere ruimte in mijn rows voo
 ![WhatsApp Image 2023-10-02 at 11 15 22](https://github.com/Daan645/layout-in-css/assets/54812898/b9918199-ea24-46f3-8995-472adfc6e366)
 Ik heb bij deze opdracht flexbox gebruikt met een direction column zodat deze op de y-as gaat. Met flex grow heb ik de groottes van de kolommen aangepast.  
 
+## Basic layout 3
+![WhatsApp Image 2023-10-02 at 10 56 00](https://github.com/Daan645/layout-in-css/assets/54812898/05214ec9-9bf2-4c58-a614-4dff37be81c9)
+Bij deze heb ik een grid gebruikt waarbij ik de footer de meeste space heb gegeven  vervolgens de main en de footer in een heb gezet zodat deze naast elkaar verschijnen.
+
+
