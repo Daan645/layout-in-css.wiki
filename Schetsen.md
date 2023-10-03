@@ -24,6 +24,10 @@ Bij deze schets heb ik 4 kolommen gebruikt en 5 rows om zo het hele scherm op te
 ![WhatsApp Image 2023-10-03 at 17 02 30](https://github.com/Daan645/layout-in-css/assets/54812898/26f85fac-7f42-4283-a231-e4543ebbe7bb)
 Bij deze layout heb ik de footer naast de main gezet op de bovenste row zodat deze ernaast wordt weergeven de 3e column heb ik het grootst gemaakt zodat deze layout helemaal klopt
 
+## Basic layout 7
+![WhatsApp Image 2023-10-03 at 17 13 12](https://github.com/Daan645/layout-in-css/assets/54812898/cc7e1732-8518-4cc4-8724-21165cb308f3)
+kwam er bij de vorige achter dat ik door de gaps in de voorbeelden teveel rows en columns had dan nodig waren bij deze heb ik het met veel minder kunnen doen daardoor en dit heb ik ook gelijk in mijn schets meegenomen!
+
 
 
 
