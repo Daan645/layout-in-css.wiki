@@ -20,6 +20,10 @@ Bij deze heb ik de volgorde moeten veranderen bijvoorbeeld de main eerst.
 ![WhatsApp Image 2023-10-03 at 16 46 52](https://github.com/Daan645/layout-in-css/assets/54812898/deda10ec-badd-4a22-9a66-7ddb6278489f)
 Bij deze schets heb ik 4 kolommen gebruikt en 5 rows om zo het hele scherm op te kunnen vullen met de kollomen.
 
+## Basic layout 6
+![WhatsApp Image 2023-10-03 at 17 02 30](https://github.com/Daan645/layout-in-css/assets/54812898/26f85fac-7f42-4283-a231-e4543ebbe7bb)
+Bij deze layout heb ik de footer naast de main gezet op de bovenste row zodat deze ernaast wordt weergeven de 3e column heb ik het grootst gemaakt zodat deze layout helemaal klopt
+
 
 
 
