@@ -32,6 +32,10 @@ kwam er bij de vorige achter dat ik door de gaps in de voorbeelden teveel rows e
 ![WhatsApp Image 2023-10-03 at 17 19 12](https://github.com/Daan645/layout-in-css/assets/54812898/5ef5b27a-b98a-4cb5-b9d3-906a7853bbd0)
 Deze layout heb ik gemaakt met 3 kolommen en 3 rows met allemaal gelijke maten behalve row 2 zodat de content daar groter wordt. Op de eerste colums staat alleen de header. daarna zijn de nav main en footer gelijkmatig verdeeld.
 
+## Basic layout 9
+![WhatsApp Image 2023-10-03 at 17 27 35](https://github.com/Daan645/layout-in-css/assets/54812898/09a79a71-a863-4cef-a1a1-06eaf69163c4)
+Bij deze heb ik 2 kolommen gebruikt en 3 rows. op de eerste kolom de header en de 2e de nav daarna op de 2e row volledig de main want die had ik groter gemaakt. en op de 3e row heb ik op alle 3 de kolommen de footer gezet.
+
 
 
 
