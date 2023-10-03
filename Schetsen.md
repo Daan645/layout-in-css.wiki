@@ -12,9 +12,13 @@ Ik heb bij deze opdracht flexbox gebruikt met een direction column zodat deze op
 ![WhatsApp Image 2023-10-02 at 10 56 00](https://github.com/Daan645/layout-in-css/assets/54812898/05214ec9-9bf2-4c58-a614-4dff37be81c9)
 Bij deze heb ik een grid gebruikt waarbij ik de footer de meeste space heb gegeven  vervolgens de main en de footer in een heb gezet zodat deze naast elkaar verschijnen.
 
-## Basic layout 
+## Basic layout 4
 ![WhatsApp Image 2023-10-02 at 12 07 22 (2)](https://github.com/Daan645/layout-in-css/assets/54812898/650b40f3-762d-4afa-a910-345023129677)
 Bij deze heb ik de volgorde moeten veranderen bijvoorbeeld de main eerst.
+
+## basic layout 5
+![WhatsApp Image 2023-10-03 at 16 46 52](https://github.com/Daan645/layout-in-css/assets/54812898/deda10ec-badd-4a22-9a66-7ddb6278489f)
+Bij deze schets heb ik 4 kolommen gebruikt en 5 rows om zo het hele scherm op te kunnen vullen met de kollomen.
 
 
 
