@@ -28,6 +28,10 @@ Bij deze layout heb ik de footer naast de main gezet op de bovenste row zodat de
 ![WhatsApp Image 2023-10-03 at 17 13 12](https://github.com/Daan645/layout-in-css/assets/54812898/cc7e1732-8518-4cc4-8724-21165cb308f3)
 kwam er bij de vorige achter dat ik door de gaps in de voorbeelden teveel rows en columns had dan nodig waren bij deze heb ik het met veel minder kunnen doen daardoor en dit heb ik ook gelijk in mijn schets meegenomen!
 
+## Basic layout 8
+![WhatsApp Image 2023-10-03 at 17 19 12](https://github.com/Daan645/layout-in-css/assets/54812898/5ef5b27a-b98a-4cb5-b9d3-906a7853bbd0)
+Deze layout heb ik gemaakt met 3 kolommen en 3 rows met allemaal gelijke maten behalve row 2 zodat de content daar groter wordt. Op de eerste colums staat alleen de header. daarna zijn de nav main en footer gelijkmatig verdeeld.
+
 
 
 
