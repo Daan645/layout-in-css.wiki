@@ -8,7 +8,8 @@ Hierin vind je mijn schetsen die ik had gemaakt voor mijn grids. Mijn schetsen z
 
 <details>
 <summary>basic layout 1</summary>
-![WhatsApp Image 2023-10-03 at 17 27 35](https://github.com/Daan645/layout-in-css/assets/54812898/444835ee-13b0-4915-950b-563377341e60)
+![Schermafbeelding 2023-10-05 111518](https://github.com/Daan645/layout-in-css/assets/54812898/b0a8377c-5de5-4135-a76b-612b6c04538f)
+
 
 Bij deze schets heb ik een grid gebruikt met een grotere ruimte in mijn rows voor de main en de nav. ik heb alle delen gedefignieerd in grid area waardoor ik deze template heb kunnen maken.
 </details>
