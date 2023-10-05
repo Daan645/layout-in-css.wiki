@@ -1,5 +1,4 @@
-Hierin vind je mijn schetsen die ik had gemaakt voor mijn grids. Mijn schetsen zijn niet geweldig, maar ze hielpen mij wel om te realiseren hoe ik de layout moest maken. Vooral door de lijntjes die ik had getekend, kon ik zien hoeveel rijen en kolommen ik moest maken in mijn code.
-
+Hierin vind je mijn schetsen die ik had gemaakt voor mijn grids. De schetsen hielpen mij goed om te bepalen waar ik de columns en rows moest plaatsen maar ook waar elk element moest komen te staan. Ik de rows en colums aangegeven met lijntjes en cijfers, de elementen heb ik aangegeven met pijltjes en tekst.
  
 
 ## 📅4-10-2023
