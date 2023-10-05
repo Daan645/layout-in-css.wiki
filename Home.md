@@ -34,8 +34,8 @@ Welkom in mijn grid-layout wiki hierin kun je lekker makkelijk navigeren door mi
 
  
 
-* [Issues]()
+* [Issues](https://github.com/Daan645/layout-in-css/issues)
 
  
 
-* [Github Projects]()
+* [Live Website](https://daan645.github.io/layout-in-css/src/)
