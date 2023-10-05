@@ -1,1 +1,3 @@
-analyseren
+Voor deze opdracht is mij gevraagd verschillende css layouts te maken en dit is hoe ik te werk ging: 
+
+Ten eerste heb ik gekeken wat voor layout ik moest maken en vervolgens heb ik deze geschetst en bekeken waar de grids moesten. Daarna heb ik gekeken op <a href="https://css-tricks.com/snippets/css/complete-guide-grid/">CSS Tricks</a> voor een uitgebreide documentatie over hoe grid werkt. Ik vond het nog wel erg moeilijk dus ben daarna ook naar een docent gegaan om nog eens natevragen wat ik niet begreep. Nadat ik begreep hoe grid werkt en schetsen had gemaakt ben ik pas begonnen met bouwen
